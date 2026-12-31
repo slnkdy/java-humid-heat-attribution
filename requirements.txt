@@ -1,0 +1,11 @@
+numpy
+pandas
+xarray
+scipy
+matplotlib
+cartopy
+pytest
+zarr      # only for scripts/download_*.py
+cftime
+aiohttp
+fsspec
